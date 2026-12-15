@@ -1,9 +1,9 @@
 {
   "_lisez_moi": "Manifeste de version, a publier a la racine du site. PROJETLIA le demande au demarrage. 'obligatoire' bloque l'ouverture des modules : a reserver aux corrections qui rendraient un calcul faux.",
-  "version": "1.58.5",
+  "version": "1.58.6",
   "obligatoire": false,
-  "publie_le": "2026-11-29",
-  "notes": "Mise à jour de sécurité : affichage protégé des noms saisis ou importés, valeurs aberrantes refusées, calculs de BTPEDIA bornés, confirmation avant de restaurer une sauvegarde non chiffrée.",
+  "publie_le": "2026-12-15",
+  "notes": "L'accès offert se ferme à sa date avec un message clair et l'écran des formules ; une licence achetée ensuite remplace proprement le code. Export Excel de CREATA renommé.",
   "liens": {
     "mac": "https://www.budappsai.com/telecharger.html",
     "mac_arm": "https://www.budappsai.com/telecharger.html",
