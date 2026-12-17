@@ -1,9 +1,9 @@
 {
   "_lisez_moi": "Manifeste de version, a publier a la racine du site. PROJETLIA le demande au demarrage. 'obligatoire' bloque l'ouverture des modules : a reserver aux corrections qui rendraient un calcul faux.",
-  "version": "1.58.6",
+  "version": "1.58.7",
   "obligatoire": false,
-  "publie_le": "2026-12-15",
-  "notes": "L'accès offert se ferme à sa date avec un message clair et l'écran des formules ; une licence achetée ensuite remplace proprement le code. Export Excel de CREATA renommé.",
+  "publie_le": "2026-12-16",
+  "notes": "CREATA : un achat peut revenir chaque mois, chaque trimestre, certains mois ou une seule fois ; son montant suit les ventes ou reste fixe. Les montants fixes comptent dans les charges fixes du point mort. Culture RSE : un radar montre la démarche sur cinq axes. Sur un PC à écran tactile, les exports de BTPEDIA restent ceux d'un ordinateur.",
   "liens": {
     "mac": "https://www.budappsai.com/telecharger.html",
     "mac_arm": "https://www.budappsai.com/telecharger.html",
