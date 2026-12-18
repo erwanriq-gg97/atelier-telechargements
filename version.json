@@ -1,9 +1,9 @@
 {
   "_lisez_moi": "Manifeste de version, a publier a la racine du site. PROJETLIA le demande au demarrage. 'obligatoire' bloque l'ouverture des modules : a reserver aux corrections qui rendraient un calcul faux.",
-  "version": "1.58.9",
+  "version": "1.58.10",
   "obligatoire": false,
-  "publie_le": "2026-12-17",
-  "notes": "Affichage téléphone corrigé : les boutons d’aide ne recouvrent plus les fenêtres, le bandeau de chiffres de Gestion tient sur deux colonnes et les neuf applications s’adaptent à la largeur de l’écran.",
+  "publie_le": "2026-12-18",
+  "notes": "Un message « patientez » s’affiche quand une licence vient d’être saisie, CREATA s’ouvre sur Marché et territoire, SMIC et inflation à jour, NF DTU 13.1 dans BTPEDIA et accueil d’ENERGIA corrigé sur téléphone.",
   "liens": {
     "mac": "https://www.budappsai.com/telecharger.html",
     "mac_arm": "https://www.budappsai.com/telecharger.html",
