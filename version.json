@@ -1,9 +1,9 @@
 {
   "_lisez_moi": "Manifeste de version, a publier a la racine du site. PROJETLIA le demande au demarrage. 'obligatoire' bloque l'ouverture des modules : a reserver aux corrections qui rendraient un calcul faux.",
-  "version": "1.58.11",
+  "version": "1.59.0",
   "obligatoire": false,
-  "publie_le": "2026-12-25",
-  "notes": "Sur téléphone : la flèche retour revient page par page, les bandes blanches et le décalage de CREATA ont disparu, un document non enregistré ne se ferme plus par erreur.",
+  "publie_le": "2026-12-28",
+  "notes": "Nouveau : Projé9 Lite, quelques questions et un radar pour préparer un projet. Claude peut aussi vous y aider en formule Standard. En Standard, les exports s'arrêtent au financement.",
   "liens": {
     "mac": "https://www.budappsai.com/telecharger.html",
     "mac_arm": "https://www.budappsai.com/telecharger.html",
